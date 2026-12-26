@@ -75,20 +75,7 @@ p{line-height:2}
 .float{position:fixed;bottom:-30px;z-index:0;color:#e3a6b8;opacity:.55;pointer-events:none;animation:floatUp linear forwards}
 @keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
 .sparkle{position:absolute;color:#f5d998;animation:twinkle 2s infinite alternate}
-.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;text-align:right;margin-top:20px}
-.memory-card{padding:19px 17px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#42243a99,#170e1bbb);box-shadow:0 12px 35px #0004}
-.memory-icon{font-size:25px;margin-bottom:7px}
-.memory-date{font:600 12px 'Playfair Display',serif;color:var(--gold);direction:ltr;text-align:right;letter-spacing:1px}
-.memory-card h3{font-size:17px;color:#f7dfb6;margin:7px 0}
-.memory-card p{font-size:13px;color:var(--muted);line-height:1.9;margin:0}
-.birthday-box{margin-top:16px;padding:19px;border:1px dashed #d9b87588;border-radius:19px;background:#e7c98b0b}
-.birthday-dates{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:13px 0}
-.birthday-date{padding:12px 15px;border-radius:14px;background:#160d19aa;border:1px solid #a77e4e66;min-width:125px}
-.birthday-date strong{display:block;color:var(--gold);font:600 22px 'Playfair Display',serif;direction:ltr}
-.birthday-date span{font-size:11px;color:var(--muted)}
-.little-things{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:15px 0}
-.little-things span{border:1px solid #a77e4e77;background:#211522aa;color:#f2d9b2;border-radius:999px;padding:8px 13px;font-size:13px}
-@media(max-width:480px){.panel{border-radius:21px}.letter{font-size:14.5px}.tree-stage{height:300px}.tree3d{transform:scale(.9)}.timebox{min-width:58px}.music-pill{bottom:7px;left:7px}.memory-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.panel{border-radius:21px}.letter{font-size:14.5px}.tree-stage{height:300px}.tree3d{transform:scale(.9)}.timebox{min-width:58px}.music-pill{bottom:7px;left:7px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -101,7 +88,7 @@ p{line-height:2}
   <div class="brandmark">♥</div>
   <div class="eyebrow">A little universe made for you</div>
   <h1>For Rahma</h1>
-  <div class="sub">نور عيني…<br>فيه حكايات صغيرة وذكريات مستنياكي.</div>
+  <div class="sub">نور عيني…<br>في أول السنة الجديدة، في حاجة صغيرة مستنياكي.</div>
   <div class="envelope-wrap">
    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="افتحي الظرف">
     <div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div><div class="seal">♥</div>
@@ -109,7 +96,7 @@ p{line-height:2}
   </div>
   <button class="btn" id="openBtn">افتحي رسالتك يا رحمة</button>
   <div class="goldline"></div>
-  <div class="eyebrow">A little story made of real moments</div>
+  <div class="eyebrow">New Year · 2027</div>
   <div class="footer">A small surprise, from my heart to yours</div>
  </div>
 </section>
@@ -118,49 +105,8 @@ p{line-height:2}
  <div class="wrap">
   <div class="eyebrow">A letter from my heart</div><h2>إلى رحمة، نور عيني ❤️</h2>
   <div class="panel"><div class="letter" id="letterText"></div>
-   <div class="btnrow"><button class="btn" id="toMemories">تعالي نفتكر حكايتنا ✨</button></div>
+   <div class="btnrow"><button class="btn" id="toTree">كمّلي المفاجأة ✨</button></div>
   </div>
- </div>
-</section>
-
-<section class="screen hidden" id="memoriesSection">
- <div class="wrap">
-  <div class="eyebrow">Our story, our little moments</div>
-  <h2>حكايتنا وذكرياتنا ❤️</h2>
-  <p class="sub">مش لازم تكون الذكريات كبيرة… ساعات موقف صغير بيفضل عايش جوانا.</p>
-  <div class="memory-grid">
-   <article class="memory-card">
-    <div class="memory-icon">💌</div><div class="memory-date">14 · 10 · 2026</div>
-    <h3>أول كلام بينا</h3><p>أول مرة اتكلمنا… يوم بقى علامة مميزة في حكايتنا، وبداية تفاصيل حلوة كتير.</p>
-   </article>
-   <article class="memory-card">
-    <div class="memory-icon">😂</div><div class="memory-date">25 · 11 · 2026</div>
-    <h3>يوم امتحان اللاب</h3><p>اليوم اللي جيت أمتحن معاكي في اللاب وفضلت أضحك عليكي… موقف كل ما أفتكره أبتسم.</p>
-   </article>
-   <article class="memory-card">
-    <div class="memory-icon">💻</div><div class="memory-date">يوم الكابستون</div>
-    <h3>المشروع اللي عدّيناه</h3><p>تاني يوم الكامب، ومشروع الكابستون اللي كنا فاكرين إننا هنسقط بسببي… وفي الآخر عدّينا، وكان يوم جميل أوي بصراحة.</p>
-   </article>
-   <article class="memory-card">
-    <div class="memory-icon">❤️</div><div class="memory-date">كل يوم</div>
-    <h3>تفصيلة بتتكرر</h3><p>اللي يفرحك يفرحني، واللي يزعلك يزعلني. وحتى وإنتِ بعيدة، بحس إنك قريبة من تفاصيل يومي.</p>
-   </article>
-  </div>
-  <div class="birthday-box">
-   <div class="eyebrow">A date I'll always remember</div>
-   <h3 style="color:var(--gold);margin:8px 0">تفصيلة صغيرة عن يوم ميلادك 🎂</h3>
-   <p class="sub" style="margin:5px 0">فيه تاريخين ليهم حكاية عندي، وافتكاري ليهم جزء من تفاصيلك اللي مش بنساها.</p>
-   <div class="birthday-dates">
-    <div class="birthday-date"><strong>14 / 4 / 2011</strong><span>تاريخ ميلادك الحقيقي</span></div>
-    <div class="birthday-date"><strong>19 / 4 / 2011</strong><span>التاريخ اللي كنت فاكره</span></div>
-   </div>
-   <p class="sub" style="font-size:13px;margin:0">مش مجرد أرقام… دي تفصيلة صغيرة مرتبطة بيكي وبحكايتنا. ❤️</p>
-  </div>
-  <div class="goldline"></div>
-  <h3 style="color:var(--gold)">حاجات على مزاج رحمة 😂</h3>
-  <p class="sub">فيه حاجات بسيطة بتفرّحك، وأنا بقيت عارفها:</p>
-  <div class="little-things"><span>🍕 الأكل</span><span>😴 النوم</span><span>🏡 القعدة في البيت</span><span>😊 ضحكتك</span></div>
-  <div class="btnrow"><button class="btn" id="toTree">كمّلي المفاجأة ✨</button></div>
  </div>
 </section>
 
@@ -178,7 +124,7 @@ p{line-height:2}
    <button class="ornament" data-note="ضحكتك من الحاجات اللي بتخلّي يومي أحلى.">✦</button>
    <button class="ornament" data-note="بحب تفاصيلك الصغيرة، حتى هزارك وعفويتك.">♥</button>
    <button class="ornament" data-note="نفسي نعيش لحظات حلوة كتير ونفتكرها سوا.">✧</button>
-   <button class="ornament" data-note="اللي يفرحك يفرحني، واللي يزعلك يهمني… ودايمًا أتمنى أشوفك مبسوطة.">❀</button>
+   <button class="ornament" data-note="كل سنة وإنتِ قريبة من قلبي، وربنا يديمك في حياتي.">❀</button>
   </div>
   <div class="note" id="treeNote">اضغطي على زينة من الشجرة ❤️</div>
   <button class="btn" id="toPromise">فيه وعد كمان…</button>
@@ -189,10 +135,10 @@ p{line-height:2}
  <div class="wrap">
   <div class="eyebrow">My promise to you</div><h2>وعد مني ❤️</h2>
   <div class="panel">
-   <p class="promise">أوعدك إني أفضل أحاول وأعمل اللي أقدر عليه علشان أشوفك فرحانة، وأكون شخص يسمعك ويفهمك ويقدّر وجودك.</p>
-   <p class="promise">ولو في يوم حصل زعل أو سوء تفاهم، أتمنى نتكلم بهدوء ونفهم بعض، ونحافظ على الاحترام والحلو اللي بينا.</p>
+   <p class="promise">أوعدك إني أفضل أحاول وأعمل كل اللي أقدر عليه علشان أشوفك فرحانة، وأكون سند ليكي، وأسمعك، وأحافظ على ضحكتك على قد ما أقدر.</p>
+   <p class="promise">وأنا عمري ما أزعل منك، مهما في مرة ضايقتيني. المهم نفضل نتكلم ونفهم بعض، ونحافظ على الحلو اللي بينا.</p>
    <div class="goldline"></div>
-   <p class="sub">نفسي نعيش لحظات حلوة كتير، وكل مرة نفتكر موقف قديم نبتسم ونقول إن أيامنا فيها تفاصيل تستاهل تتحكي.</p>
+   <p class="sub">نفسي نعيش سوا لحظات حلوة كتير، وكل سنة نفتكر اللي فات ونقول: لسه الجاي أحلى.</p>
    <button class="btn" id="toFinal">آخر حاجة ليكي…</button>
   </div>
  </div>
@@ -203,9 +149,9 @@ p{line-height:2}
   <div class="eyebrow">One last thing</div><div style="font-size:48px;margin:12px">✨ ❤️ ✨</div>
   <h2>Happy New Year, Rahma</h2>
   <div class="panel">
-   <div class="final-line">أتمنى تفضلي دايمًا مبسوطة، وتفضلي ضحكتك منوّرة أيامك.</div>
+   <div class="final-line">لو قدرت أوصلك إحساس واحد بس، أتمنى تعرفي إنك غالية عندي أكتر مما تتخيلي.</div>
    <div class="goldline"></div>
-   <p class="sub">شكرًا على كل كلام حلو، وكل ضحكة، وكل ذكرى صغيرة خلت الأيام ألطف.</p>
+   <p class="sub">ربنا يديمك في حياتي، وتفضلي جنبي ونعيش سوا لحظات حلوة كتير.</p>
    <div class="final-line" style="font-size:27px">من قلبي لقلبك، نور عيني ❤️</div>
   </div>
   <div class="countdown" id="countdown" aria-label="العد التنازلي للسنة الجديدة">
@@ -216,17 +162,17 @@ p{line-height:2}
 </section>
 
 <script>
-const ids=['intro','letter','memoriesSection','treeSection','promiseSection','finalSection'];
+const ids=['intro','letter','treeSection','promiseSection','finalSection'];
 function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'});}
 const paragraphs=[
-'عارفة؟ أنا ساعات ببقى مش عارف أوصفلك إنتِ غالية عندي قد إيه، بس حبيت أعملك مكان صغير يجمع شوية من الذكريات والتفاصيل اللي بحب أفتكرها.',
-'أكتر حاجة مميزة فيكي بالنسبة لي ضحكتك، وكلامنا الحلو مع بعض. حاجات بسيطة، بس بتفرق في يومي فعلًا.',
-'من أول مرة اتكلمنا يوم 14/10/2026، لموقف امتحان اللاب يوم 25/11، لحد حكاية الكابستون… كل موقف فيهم ليه مكانه عندي.',
-'والحلو إن مش لازم نكون في نفس المكان عشان أفتكرِك؛ ساعات تفصيلة صغيرة في يومي تفكرني بكلامنا أو بضحكتك.',
-'اللي يفرحك يفرحني، واللي يزعلك يهمني. وأتمنى دايمًا أكون سبب في ابتسامة، مش في زعل.',
-'أنا بحب تفاصيلك زي ما هي، حتى حبك للأكل والنوم والقعدة في البيت 😂',
-'عملتلك الصفحة دي علشان أقولك إن الذكريات الحلوة مش محتاجة صور كتير؛ ساعات كلمة وموقف وضحكة بيكفوا.',
-'أتمنى السنة الجديدة تكون مليانة أيام لطيفة ونجاحات وضحك وذكريات حلوة ليكي.',
+'عارفة؟ أنا ساعات ببقى مش عارف أوصفلك إنتِ غالية عندي قد إيه، ولا أوصف كمية الحب اللي في قلبي ليكي قد إيه.',
+'بس كل اللي أعرفه إن مجرد ما أشوفك بتضحكي، بحس إن القمر ابتسم، وبكون فرحان ومبسوط من قلبي.',
+'حتى أبسط تفاصيلك، حتى هزارك وعفويتك، كل حاجة فيكي بحبها. كل حاجة فيكي حلوة، ومهما فضلت أتكلم مش هقدر أوصفلك إحساسي ناحيتك.',
+'وممكن ميكونش باين عليّا كل الكلام ده، وممكن ساعات مقدرش أعبّر عنه، بس صدقيني الوحيد اللي عارف أنا بحبك قد إيه هو ربنا.',
+'أنا مش محتاج منك تكوني مثالية، أنا بحبك زي ما إنتِ، بكل تفاصيلك، ومش مستني منك تكوني حد غير نفسك.',
+'ووعد مني إني أفضل أحاول وأعمل كل اللي أقدر عليه علشان أشوفك فرحانة، وأكون سند ليكي، وأحميكي، وأسمعك، وأحافظ على ضحكتك على قد ما أقدر.',
+'نفسي نعيش سوا لحظات حلوة كتير، ونفضل نفتكر كل سنة عدت علينا ونقول: يااه، لسه الجاي أحلى.',
+'كل سنة وإنتِ أجمل حاجة في أيامي، وربنا يديمك في حياتي، وتفضلي جنبي ونعيش سوا كل لحظة حلوة، ونفضل مع بعض طول العمر.',
 'Happy New Year, Rahma. ❤️'
 ];
 document.getElementById('letterText').innerHTML=paragraphs.map(t=>'<p>'+t+'</p>').join('');
@@ -237,16 +183,15 @@ async function startMusic(){
  try{await audio.play();started=true;musicToggle.textContent='♫ الموسيقى شغّالة';}
  catch(e){musicToggle.textContent='♫ اضغطي هنا لتشغيل الموسيقى';}
 }
-function openLetter(){
+async function openLetter(){
  document.getElementById('envelope').classList.add('opened');
- show('letter');
- startMusic();
+ await startMusic();
+ setTimeout(()=>show('letter'),350);
 }
 document.getElementById('openBtn').addEventListener('click',openLetter);
 document.getElementById('envelope').addEventListener('click',openLetter);
 document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
-musicToggle.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();started=true;musicToggle.textContent='♫ الموسيقى شغّالة';}catch(e){musicToggle.textContent='♫ اضغطي هنا لتشغيل الموسيقى';}}else{audio.pause();musicToggle.textContent='♫ الموسيقى متوقفة';}});
-document.getElementById('toMemories').onclick=()=>show('memoriesSection');
+musicToggle.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();musicToggle.textContent='♫ الموسيقى شغّالة';}catch(e){musicToggle.textContent='♫ اضغطي هنا لتشغيل الموسيقى';}}else{audio.pause();musicToggle.textContent='♫ الموسيقى متوقفة';}});
 document.getElementById('toTree').onclick=()=>show('treeSection');
 document.querySelectorAll('.ornament').forEach(b=>b.addEventListener('click',()=>{document.getElementById('treeNote').textContent=b.dataset.note;}));
 document.getElementById('toPromise').onclick=()=>show('promiseSection');
@@ -259,4 +204,7 @@ function updateCountdown(){
  document.getElementById('secs').textContent=Math.floor(diff%60000/1000);
 }
 updateCountdown();setInterval(updateCountdown,1000);
-setInterval(()=>{const el=document.createElement('span');el.className='float';el.textContent=Math.random()>.45?'♥':'✦';el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*17)+'px';el.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(e
+setInterval(()=>{const el=document.createElement('span');el.className='float';el.textContent=Math.random()>.45?'♥':'✦';el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*17)+'px';el.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),13000);},1250);
+</script>
+</body>
+</html>

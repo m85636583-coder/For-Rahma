@@ -237,10 +237,10 @@ async function startMusic(){
  try{await audio.play();started=true;musicToggle.textContent='♫ الموسيقى شغّالة';}
  catch(e){musicToggle.textContent='♫ اضغطي هنا لتشغيل الموسيقى';}
 }
-async function openLetter(){
+function openLetter(){
  document.getElementById('envelope').classList.add('opened');
- await startMusic();
- setTimeout(()=>show('letter'),350);
+ show('letter');
+ startMusic();
 }
 document.getElementById('openBtn').addEventListener('click',openLetter);
 document.getElementById('envelope').addEventListener('click',openLetter);

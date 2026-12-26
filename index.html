@@ -77,28 +77,6 @@ p{line-height:2}
 .sparkle{position:absolute;color:#f5d998;animation:twinkle 2s infinite alternate}
 @media(max-width:480px){.panel{border-radius:21px}.letter{font-size:14.5px}.tree-stage{height:300px}.tree3d{transform:scale(.9)}.timebox{min-width:58px}.music-pill{bottom:7px;left:7px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
-
-/* Added memories experience */
-.memory-intro{max-width:620px;margin:0 auto 22px;color:var(--muted);line-height:2}
-.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:22px 0}
-.memory-card{position:relative;text-align:right;padding:18px 17px;border:1px solid #e7c98b55;border-radius:19px;background:linear-gradient(145deg,#482337bb,#1b111dcc);box-shadow:0 12px 30px #0004;min-height:150px}
-.memory-card .memory-date{font:600 11px 'Playfair Display',serif;letter-spacing:1px;color:var(--gold);direction:ltr;text-align:right}
-.memory-card h3{font-size:17px;color:#f7dfb8;margin:8px 0}
-.memory-card p{font-size:13px;color:#e4d3d8;line-height:1.9;margin:0}
-.memory-card .memory-symbol{position:absolute;left:14px;top:12px;color:#e7c98b88;font-size:20px}
-.birthday-box{border:1px solid var(--line);border-radius:22px;padding:20px;margin:20px 0;background:linear-gradient(135deg,#3b1d31aa,#17101dcc)}
-.birthday-date{font:700 clamp(27px,7vw,38px) 'Playfair Display',serif;color:var(--gold);direction:ltr}
-.birthday-caption{font-size:13px;color:var(--muted);line-height:1.9}
-.detail-chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:17px 0}
-.detail-chip{border:1px solid #d6b67877;border-radius:999px;padding:8px 13px;background:#2a1726;color:#f5dfbd;font-size:13px}
-.secret-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:18px 0}
-.secret-card{border:1px solid #d9b97888;border-radius:17px;background:linear-gradient(145deg,#6b3044,#291625);color:#fff0dc;padding:17px 10px;min-height:90px;font:700 14px Cairo;cursor:pointer;transition:.25s}
-.secret-card:hover{transform:translateY(-3px);box-shadow:0 10px 25px #0005}
-.secret-message{min-height:65px;margin:15px auto 4px;padding:12px;color:#f4dfc1;line-height:2}
-.memory-quote{font-size:clamp(18px,4.5vw,23px);line-height:2.1;color:var(--gold);margin:22px auto;max-width:570px}
-.section-kicker{color:var(--gold);font-size:12px;letter-spacing:2px}
-@media(max-width:480px){.memory-grid,.secret-grid{grid-template-columns:1fr}.memory-card{min-height:unset}.memory-card h3{font-size:16px}}
-
 </style>
 </head>
 <body>
@@ -149,82 +127,7 @@ p{line-height:2}
    <button class="ornament" data-note="كل سنة وإنتِ قريبة من قلبي، وربنا يديمك في حياتي.">❀</button>
   </div>
   <div class="note" id="treeNote">اضغطي على زينة من الشجرة ❤️</div>
-  <div class="btnrow"><button class="btn" id="toMemories">تعالي نفتكر حكايتنا ✨</button><button class="btn ghost" id="toPromise">فيه وعد كمان…</button></div>
- </div>
-</section>
-
-
-<section class="screen hidden" id="memoriesSection">
- <div class="wrap">
-  <div class="eyebrow">Little moments, big memories</div>
-  <h2>حكايات صغيرة… غالية عندي ❤️</h2>
-  <p class="memory-intro">يمكن تكون مواقف عادية في نظر أي حد، بس أنا فاكرها؛ علشان اللحظات اللي بنعيشها سوا هي اللي بتفضل منوّرة الذاكرة.</p>
-
-  <div class="memory-grid">
-   <article class="memory-card">
-    <span class="memory-symbol">✦</span>
-    <div class="memory-date">14 / 10 / 2026</div>
-    <h3>أول كلام بينا</h3>
-    <p>من اليوم ده بدأت حكاية صغيرة، ومع الوقت بقت تفاصيلها وذكرياتها غالية عندي.</p>
-   </article>
-   <article class="memory-card">
-    <span class="memory-symbol">♥</span>
-    <div class="memory-date">25 / 11 / 2026</div>
-    <h3>امتحان اللاب</h3>
-    <p>اليوم اللي ضحكت فيه عليكي وقت امتحان اللاب… موقف بسيط، بس لسه فاكره وبيضحكني لما أفتكره.</p>
-   </article>
-   <article class="memory-card">
-    <span class="memory-symbol">✧</span>
-    <div class="memory-date">يوم الكابستون · بعد الكامب</div>
-    <h3>عدّت على خير</h3>
-    <p>فاكر يوم الكابستون بعد الكامب، لما حسّينا إن الموضوع ممكن مايكملش، وفي الآخر قدرنا نعدّيه. ذكرى من الأيام اللي مش بتتنسي.</p>
-   </article>
-   <article class="memory-card">
-    <span class="memory-symbol">❀</span>
-    <div class="memory-date">A little thing I remember</div>
-    <h3>ضحكتك وكلامك</h3>
-    <p>ضحكتك ليها طابع خاص، وكلامك الحلو وتفاصيلك العفوية بيخلّوا أي قعدة ألطف.</p>
-   </article>
-  </div>
-
-  <div class="birthday-box">
-   <div class="section-kicker">TWO DATES TO REMEMBER</div>
-   <div class="birthday-date">14 · 04 · 2011</div>
-   <div class="birthday-caption">يوم ميلادك الحقيقي… يوم مميز لأنه اليوم اللي جيتي فيه الدنيا.</div>
-   <div class="goldline"></div>
-   <div class="birthday-date">19 · 04 · 2011</div>
-   <div class="birthday-caption">وتاريخ تاني فضِل في ذاكرتي، وحبيت يكون موجود هنا برضه.</div>
-  </div>
-
-  <div class="panel">
-   <div class="eyebrow">The little things that feel like you</div>
-   <h2 style="font-size:27px">تفاصيل رحمة المميزة</h2>
-   <p class="sub">عارف إن الحاجات البسيطة دي شبهك وبتفكّرني بيكي:</p>
-   <div class="detail-chips">
-    <span class="detail-chip">🍟 حب الأكل</span>
-    <span class="detail-chip">😴 النوم</span>
-    <span class="detail-chip">🏡 القعدة في البيت</span>
-    <span class="detail-chip">😂 ضحكتك</span>
-    <span class="detail-chip">💬 كلامك الحلو</span>
-    <span class="detail-chip">✨ عفويتك</span>
-   </div>
-   <div class="memory-quote">«اللي يفرحك يفرحني واللي يزعلك يزعلني»</div>
-   <p class="sub">وبُعد المسافات مش معناه إنك مش حاضرة؛ ساعات بحس بوجودك في تفاصيل يومي، حتى وإنتِ مش قدامي.</p>
-  </div>
-
-  <div class="panel" style="margin-top:20px">
-   <div class="eyebrow">A few words, just for you</div>
-   <h2 style="font-size:27px">افتحي رسالة صغيرة 💌</h2>
-   <p class="sub">كل كارت جواه كلمة حلوة مستخبية.</p>
-   <div class="secret-grid">
-    <button class="secret-card" data-secret="ضحكتك من التفاصيل اللي بتفضل في بالي، وبتخلّي الذكرى أحلى.">رسالة عن ضحكتك ✦</button>
-    <button class="secret-card" data-secret="حتى الكلام العادي معاكي بيبقى له طعم مختلف، علشان انتي اللي بتشاركيه.">رسالة عن كلامنا ♥</button>
-    <button class="secret-card" data-secret="أتمنى أيامك تبقى مليانة راحة وفرحة وحاجات بتحبيها، من غير أي ضغط.">أمنية ليكي ❀</button>
-    <button class="secret-card" data-secret="شكرًا على كل لحظة لطيفة، وكل ضحكة، وكل ذكرى صغيرة اتجمعت وبقت حكاية.">كلمة شكر ✧</button>
-   </div>
-   <div class="secret-message" id="secretMessage">اختاري كارت… وشوفي الرسالة اللي جواه ❤️</div>
-   <div class="btnrow"><button class="btn" id="memoriesToPromise">كمّلي… فيه وعد كمان</button></div>
-  </div>
+  <button class="btn" id="toPromise">فيه وعد كمان…</button>
  </div>
 </section>
 
@@ -259,7 +162,7 @@ p{line-height:2}
 </section>
 
 <script>
-const ids=['intro','letter','treeSection','memoriesSection','promiseSection','finalSection'];
+const ids=['intro','letter','treeSection','promiseSection','finalSection'];
 function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'});}
 const paragraphs=[
 'عارفة؟ أنا ساعات ببقى مش عارف أوصفلك إنتِ غالية عندي قد إيه، ولا أوصف كمية الحب اللي في قلبي ليكي قد إيه.',
@@ -272,4 +175,36 @@ const paragraphs=[
 'كل سنة وإنتِ أجمل حاجة في أيامي، وربنا يديمك في حياتي، وتفضلي جنبي ونعيش سوا كل لحظة حلوة، ونفضل مع بعض طول العمر.',
 'Happy New Year, Rahma. ❤️'
 ];
-document.getElementById('letterText').innerHTML=paragraphs.map(t=
+document.getElementById('letterText').innerHTML=paragraphs.map(t=>'<p>'+t+'</p>').join('');
+const audio=document.getElementById('song'), musicToggle=document.getElementById('musicToggle');
+let started=false;
+async function startMusic(){
+ if(started)return;
+ try{await audio.play();started=true;musicToggle.textContent='♫ الموسيقى شغّالة';}
+ catch(e){musicToggle.textContent='♫ اضغطي هنا لتشغيل الموسيقى';}
+}
+async function openLetter(){
+ document.getElementById('envelope').classList.add('opened');
+ await startMusic();
+ setTimeout(()=>show('letter'),350);
+}
+document.getElementById('openBtn').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+musicToggle.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();musicToggle.textContent='♫ الموسيقى شغّالة';}catch(e){musicToggle.textContent='♫ اضغطي هنا لتشغيل الموسيقى';}}else{audio.pause();musicToggle.textContent='♫ الموسيقى متوقفة';}});
+document.getElementById('toTree').onclick=()=>show('treeSection');
+document.querySelectorAll('.ornament').forEach(b=>b.addEventListener('click',()=>{document.getElementById('treeNote').textContent=b.dataset.note;}));
+document.getElementById('toPromise').onclick=()=>show('promiseSection');
+document.getElementById('toFinal').onclick=()=>show('finalSection');
+function updateCountdown(){
+ const target=new Date('2027-01-01T00:00:00+02:00').getTime(), now=Date.now(), diff=Math.max(0,target-now);
+ document.getElementById('days').textContent=Math.floor(diff/86400000);
+ document.getElementById('hours').textContent=Math.floor(diff%86400000/3600000);
+ document.getElementById('mins').textContent=Math.floor(diff%3600000/60000);
+ document.getElementById('secs').textContent=Math.floor(diff%60000/1000);
+}
+updateCountdown();setInterval(updateCountdown,1000);
+setInterval(()=>{const el=document.createElement('span');el.className='float';el.textContent=Math.random()>.45?'♥':'✦';el.style.left=Math.random()*100+'vw';el.style.fontSize=(12+Math.random()*17)+'px';el.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),13000);},1250);
+</script>
+</body>
+</html>
